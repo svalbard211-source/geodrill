@@ -1,0 +1,20 @@
+{
+  "name": "geodrill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Learn the regions, provinces and cities of 167 countries on a map. Runs in the browser, offline, no account.",
+  "license": "MIT",
+  "scripts": {
+    "build-data": "node tools/build-data.mjs",
+    "test": "node test/run.mjs",
+    "screenshots": "node test/screenshots.mjs",
+    "demo-gif": "node test/demo-gif.mjs"
+  },
+  "devDependencies": {
+    "all-the-cities": "3.1.0",
+    "country-flag-icons": "1.6.20",
+    "topojson-client": "3.1.0",
+    "topojson-server": "3.0.1",
+    "topojson-simplify": "3.0.3"
+  }
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f4ef">
+<meta name="description" content="Learn and review the regions, subdivisions and cities of every country on a map. Works offline, no account.">
+<title>Geodrill</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230072B2'/%3E%3Cpath d='M8 18l5-7 5 5 3-3 4 5v3H8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app"></div>
+<noscript>Geodrill needs JavaScript. / Geodrill a besoin de JavaScript.</noscript>
+
+<template id="about-en">
+  <h2>Geodrill</h2>
+  <p>A free, open-source trainer for the regions, subdivisions and cities of the world's countries. It runs entirely in your browser: no account, no server, no tracking. Your progress is stored on this device only (export it from the settings to keep a copy).</p>
+  <h3>Data sources and licences</h3>
+  <ul>
+    <li><strong>Region shapes and names</strong>: <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a> 1:10m admin-1 states and provinces, and 1:50m countries (public domain). Shapes are simplified and reprojected by this project.</li>
+    <li><strong>Cities</strong> (positions, populations, names): <a href="https://www.geonames.org/" rel="noopener">GeoNames</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. Modified by this project: cities chosen by population only, positions reprojected, some names replaced or completed with Natural Earth populated places (public domain). Snapshot with 2020 populations.</li>
+    <li><strong>Flags</strong>: <a href="https://gitlab.com/catamphetamine/country-flag-icons" rel="noopener">country-flag-icons</a>, MIT licence.</li>
+    <li>Group names in English and French for a few countries, and fixes of a few wrong or cut names, were written by this project.</li>
+  </ul>
+  <h3>Borders</h3>
+  <p>Borders and disputed areas follow Natural Earth, with one exception: Crimea and Sevastopol are shown as part of Ukraine, its internationally recognised border (UN General Assembly resolution 68/262), as in Natural Earth's Ukrainian point-of-view data. Natural Earth's current default files draw them in Russia. Showing a border is not a political statement by this project.</p>
+  <p>Some countries changed their subdivisions after the Natural Earth data was made (for example Indonesia, Norway, Vietnam, Kenya, Ghana, Kazakhstan, Nepal, Latvia). Those maps show the older division; the tab names say so where it matters.</p>
+  <h3>Code</h3>
+  <p>MIT licence. The data build is reproducible: see <code>tools/build-data.mjs</code> in the source repository.</p>
+</template>
+<template id="about-fr">
+  <h2>Geodrill</h2>
+  <p>Un entraîneur libre et gratuit pour apprendre les régions, subdivisions et villes des pays du monde. Tout fonctionne dans votre navigateur : pas de compte, pas de serveur, pas de pistage. Votre progression est enregistrée sur cet appareil uniquement (exportez-la depuis les réglages pour en garder une copie).</p>
+  <h3>Sources des données et licences</h3>
+  <ul>
+    <li><strong>Formes et noms des régions</strong> : <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>, admin-1 au 1:10m et pays au 1:50m (domaine public). Formes simplifiées et reprojetées par ce projet.</li>
+    <li><strong>Villes</strong> (positions, populations, noms) : <a href="https://www.geonames.org/" rel="noopener">GeoNames</a>, sous licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="noopener">CC BY 4.0</a>. Modifiées par ce projet : villes choisies uniquement selon leur population, positions reprojetées, certains noms remplacés ou complétés par Natural Earth populated places (domaine public). Instantané avec les populations de 2020.</li>
+    <li><strong>Drapeaux</strong> : <a href="https://gitlab.com/catamphetamine/country-flag-icons" rel="noopener">country-flag-icons</a>, licence MIT.</li>
+    <li>Les noms anglais et français des regroupements de quelques pays, et la correction de quelques noms faux ou tronqués, ont été écrits par ce projet.</li>
+  </ul>
+  <h3>Frontières</h3>
+  <p>Les frontières et zones disputées suivent Natural Earth, avec une exception : la Crimée et Sébastopol sont rattachées à l’Ukraine, selon sa frontière internationalement reconnue (résolution 68/262 de l’Assemblée générale de l’ONU), comme dans les données « point de vue ukrainien » de Natural Earth. Les fichiers par défaut actuels de Natural Earth les placent en Russie. Afficher une frontière n’est pas une prise de position de ce projet.</p>
+  <p>Certains pays ont changé de découpage après la réalisation des données Natural Earth (par exemple l’Indonésie, la Norvège, le Vietnam, le Kenya, le Ghana, le Kazakhstan, le Népal, la Lettonie). Ces cartes montrent l’ancien découpage ; le nom de l’onglet le signale quand c’est important.</p>
+  <h3>Code</h3>
+  <p>Licence MIT. La génération des données est reproductible : voir <code>tools/build-data.mjs</code> dans le dépôt source.</p>
+</template>
+
+<script src="data/index.js"></script>
+<script src="js/core.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/map.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

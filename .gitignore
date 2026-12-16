@@ -1,0 +1,16 @@
+# dependencies and download caches
+node_modules/
+tools/.cache/
+.npm/
+# secrets and local settings (never commit)
+.env
+.env.*
+*.pem
+*.key
+.claude/
+# system and editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
